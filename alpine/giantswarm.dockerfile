@@ -1,4 +1,4 @@
-FROM --platform=linux/amd64 alpine:3.23.4
+FROM --platform=linux/amd64 alpine:3.25.0
 
 RUN apk add --no-cache ca-certificates
 
