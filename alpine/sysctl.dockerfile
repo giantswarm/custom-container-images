@@ -1,4 +1,4 @@
-FROM --platform=linux/amd64 alpine:3.23.4
+FROM --platform=linux/amd64 alpine:3.25.0
 
 RUN addgroup -g 1000 -S giantswarm && adduser -u 1000 -S giantswarm -G giantswarm
 
