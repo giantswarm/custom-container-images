@@ -21,6 +21,9 @@ module-b @giantswarm/team-honeybadger
 .circleci/docs-scriptrunner.yml @giantswarm/team-honeybadger
 docs-scriptrunner/default.dockerfile @giantswarm/team-honeybadger
 
+.circleci/perf-report-ci.yml @giantswarm/team-moose
+perf-report-ci @giantswarm/team-moose
+
 .circleci/yamllint.yml @giantswarm/team-honeybadger
 yamllint/default.dockerfile @giantswarm/team-honeybadger
 yamllint/requirements.txt @giantswarm/team-honeybadger
