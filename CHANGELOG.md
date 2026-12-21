@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 We use dates instead of semantic versions.
 
+## 2026-12-18
+
+### Added
+
+- `perf-report-ci` image: Alpine with python3, PyYAML, curl, jq, the GitHub CLI and tar, running as a non-root user, for the report step of the Envoy Gateway load-test pipeline.
+
 ## 2026-11-04
 
 ### Added

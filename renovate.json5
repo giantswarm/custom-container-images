@@ -107,6 +107,12 @@
       "commitMessagePrefix": "node-exporter:",
     },
     {
+      "matchFileNames": ["perf-report-ci/**", ".circleci/perf-report-ci.yml"],
+      "groupName": "perf-report-ci dependencies",
+      "additionalBranchPrefix": "perf-report-ci/",
+      "commitMessagePrefix": "perf-report-ci:",
+    },
+    {
       "matchFileNames": ["sonobuoy/**", ".circleci/sonobuoy.yml"],
       "groupName": "sonobuoy dependencies",
       "additionalBranchPrefix": "sonobuoy/",
