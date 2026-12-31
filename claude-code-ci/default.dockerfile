@@ -1,4 +1,4 @@
-FROM --platform=linux/amd64 node:24.17.0-alpine3.23
+FROM --platform=linux/amd64 node:24.24.0-alpine3.25
 
 RUN apk add --no-cache \
     bash \
