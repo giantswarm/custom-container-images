@@ -1,3 +1,3 @@
-FROM --platform=linux/amd64 amazon/aws-cli:2.34.50@sha256:6c78a2220017a580a61b84abe723a0df8231792387881aa7751ddaa0c904be35
+FROM --platform=linux/amd64 amazon/aws-cli:2.44.11@sha256:8fd07ecf565c38fada3a2ec25899cd538528fdbdf6ecc42ecc3d76e45a4d72c0
 
 RUN yum -y install tar
